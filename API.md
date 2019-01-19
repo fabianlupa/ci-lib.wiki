@@ -13,6 +13,7 @@
 ```
 GET /atc/run/:id
 ```
+Retrieves the header information and findings of an ATC Check Run. If the run is not finished the findings will be empty. `:id` identifies a run by its display id (`SATC_D_AC_DISPLAY_ID`, table `SATC_AC_RESULTH`).
 
 ### Response
 ```json
